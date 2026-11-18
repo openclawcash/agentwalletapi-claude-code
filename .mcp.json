@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@openclawcash/mcp-server@0.1.29"
+        "@openclawcash/mcp-server@0.1.30"
       ],
       "env": {
         "OPENCLAWCASH_AGENT_KEY": "${user_config.agent_key}",
